@@ -1,0 +1,49 @@
+//CODE GENERATION
+// Create a C++ class Diagnostic with fields: id(string), type(string), value(double).
+// Supported types: "RPM", "EngineLoad", "CoolantTemp".
+// Provide constructor, getters, setters, and a display() function.
+// Implement all functions of Diagnostic class declared in Diagnostic.h
+// Create a Car class that holds diagnostics.
+// Store diagnostics in a map<string,double> where key=type.
+// Methods:
+// - addDiagnostic(Diagnostic)
+// - computePerformanceScore()
+// - checkAlerts() returns string message if issues.
+// - getId()
+// Implement Car class methods:
+// performance score = 100 - (rpm/100 + engineLoad*0.5 + (coolantTemp-90)*2)
+// Alerts:
+// score < 40 → “Severe Engine Stress”
+// Missing diagnostic → “Sensor Failure Detected”
+// Create GarageMonitor class that manages multiple Car objects.
+// - addDiagnostic(Diagnostic)
+// - printCarStatuses()
+// Implement GarageMonitor methods:
+// - addDiagnostic: creates Car if not exists
+// - printCarStatuses: prints ID, score, alerts
+// Load diagnostics from a CSV file (carId,type,value).
+// Example data:
+// Car1,RPM,6500
+// Car1,CoolantTemp,120
+// Car2,EngineLoad,95
+// Use GarageMonitor to load & print car statuses.
+
+//UNIT TESTING:
+//Unit test cases using <cassert>
+//Implement the following test cases:
+//Car with rpm=6500, load=95, temp=120 → score < 40 → Severe Engine Stress.
+//Car missing CoolantTemp → Sensor Failure Detected.
+//Garage with cars [score=70, score=30] → avg = 50.
+//Boundary: exactly score=40 → no alert.
+//Empty CSV → must throw exception.
+//Use simple functions with assert(...) to validate conditions.Create another file for generating these test cases.
+
+//DOCUMENTATION
+//The README should include an Introduction, System Requirements (such as cassert  and required VS Code extensions), detailed explanations of the implemented classes and their functions, and sample input/output to demonstrate the system’s functionality.
+
+//CODE REFACTORING:
+//Go through all files in this folder and refactor them to improve readability, maintainability, and performance.
+
+
+//MESSYCODE:
+//efactor the code into an OOP design with classes (e.g., Vehicle, FleetManager) using encapsulation, constructors, const correctness, and exception handling. Also implement file input with proper error handling, In code review.cpp file.
